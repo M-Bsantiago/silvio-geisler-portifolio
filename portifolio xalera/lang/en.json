@@ -1,0 +1,21 @@
+{
+  "home": "Home",
+  "about": "About Me",
+  "payments": "Payments",
+  "developer": "Developer",
+  "title": "Academic Portfolio",
+  "subtitle": "Professional contact and payment information",
+
+  "about_text": "My school career began in 2012 at St. Georg Elementary School in Emmerich am Rhein. Currently, I attend the Emmerich am Rhein Comprehensive School. After graduation, I will begin an apprenticeship as an automotive mechatronics technician.",
+
+  "contact_title": "Contact",
+  "phone": "Phone",
+  "email": "Email",
+  "address": "Address",
+  "city": "City",
+  "postal": "Postal Code",
+
+  "payment_title": "Payments",
+  "paypal": "PayPal",
+  "iban": "IBAN"
+}

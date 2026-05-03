@@ -1,0 +1,21 @@
+{
+  "home": "Startseite",
+  "about": "Über mich",
+  "payments": "Zahlungen",
+  "developer": "Entwickler",
+  "title": "Akademisches Portfolio",
+  "subtitle": "Kontakt- und Zahlungsinformationen",
+
+  "about_text": "Meine Schulische Laufbahn begann 2012 an der ST.Georg Grundschule in Emmerich am Rhein. Derzeit gehe ich noch Zur Gesamt Schule Emmerich am Rhein. Nach meinem Abschluss werde ich eine Ausbildung als KFZ-Mechatroniker starten.",
+
+  "contact_title": "Kontakt",
+  "phone": "Telefon",
+  "email": "E-Mail",
+  "address": "Adresse",
+  "city": "Stadt",
+  "postal": "Postleitzahl",
+
+  "payment_title": "Zahlungen",
+  "paypal": "PayPal",
+  "iban": "IBAN"
+}
